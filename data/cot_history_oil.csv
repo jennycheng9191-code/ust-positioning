@@ -5339,6 +5339,11 @@ date,scheme,basis,contract,category,long,short,spread,net,net_chg,pctile,z,trade
 2026-11-24,disagg,combined,wti,m_money,146315,88751,418800,57564,-3255,7.5,-0.96,62,32,2317527
 2026-11-24,disagg,combined,wti,other_rept,156002,71952,498580,84050,-9744,39.7,-0.28,79,36,2317527
 2026-11-24,disagg,combined,wti,nonrept,79056,51877,,27179,3680,66.9,-0.02,,,2317527
+2026-12-01,disagg,combined,wti,prod_merc,687357,295450,,391907,10329,99.7,1.69,61,60,2334920
+2026-12-01,disagg,combined,wti,swap,128329,668376,236005,-540047,10324,13.3,-0.7,11,24,2334920
+2026-12-01,disagg,combined,wti,m_money,146977,86177,408559,60800,3236,8.1,-0.9,64,33,2334920
+2026-12-01,disagg,combined,wti,other_rept,143190,72874,506807,70316,-13734,32.9,-0.74,72,41,2334920
+2026-12-01,disagg,combined,wti,nonrept,77696,60672,,17024,-10155,51.5,-0.83,,,2334920
 2006-06-13,disagg,futonly,wti,prod_merc,258629,347756,,-89127,,,,58,68,1044276
 2006-06-13,disagg,futonly,wti,swap,156931,92458,181783,64473,,,,14,13,1044276
 2006-06-13,disagg,futonly,wti,m_money,105155,95457,123283,9698,,,,50,40,1044276
@@ -10679,6 +10684,11 @@ date,scheme,basis,contract,category,long,short,spread,net,net_chg,pctile,z,trade
 2026-11-24,disagg,futonly,wti,m_money,147143,135229,289694,11914,-3900,3.5,-1.4,56,30,1823549
 2026-11-24,disagg,futonly,wti,other_rept,147707,107186,260101,40521,-6801,32.4,-0.87,48,38,1823549
 2026-11-24,disagg,futonly,wti,nonrept,69240,45427,,23813,3427,66.6,-0.03,,,1823549
+2026-12-01,disagg,futonly,wti,prod_merc,664125,275439,,388686,7999,99.8,1.72,59,58,1850112
+2026-12-01,disagg,futonly,wti,swap,137577,582178,139449,-444601,12334,19.2,-0.34,9,25,1850112
+2026-12-01,disagg,futonly,wti,m_money,143915,131953,289163,11962,48,3.6,-1.38,59,30,1850112
+2026-12-01,disagg,futonly,wti,other_rept,143832,114204,264376,29628,-10893,29.4,-1.25,45,40,1850112
+2026-12-01,disagg,futonly,wti,nonrept,67675,53350,,14325,-9488,48.9,-0.85,,,1850112
 2006-06-13,disagg,options,wti,prod_merc,105229,108212,,-2983,,,,,,652896
 2006-06-13,disagg,options,wti,swap,-11333,908,233190,-12241,,,,,,652896
 2006-06-13,disagg,options,wti,m_money,16210,-4450,72467,20660,,,,,,652896
@@ -16019,6 +16029,11 @@ date,scheme,basis,contract,category,long,short,spread,net,net_chg,pctile,z,trade
 2026-11-24,disagg,options,wti,m_money,-828,-46478,129106,45650,645,95.6,1.71,,,493978
 2026-11-24,disagg,options,wti,other_rept,8295,-35234,238479,43529,-2943,75.4,0.83,,,493978
 2026-11-24,disagg,options,wti,nonrept,9816,6450,,3366,253,70.2,0.05,,,493978
+2026-12-01,disagg,options,wti,prod_merc,23232,20011,,3221,2330,29.4,-1.34,,,484808
+2026-12-01,disagg,options,wti,swap,-9248,86198,96556,-95446,-2010,9.9,-1.4,,,484808
+2026-12-01,disagg,options,wti,m_money,3062,-45776,119396,48838,3188,97.3,1.86,,,484808
+2026-12-01,disagg,options,wti,other_rept,-642,-41330,242431,40688,-2841,69.6,0.67,,,484808
+2026-12-01,disagg,options,wti,nonrept,10021,7322,,2699,-667,63.6,-0.29,,,484808
 1995-03-21,legacy,combined,wti,noncomm,41647,5014,27941,36633,,,,38,13,391567
 1995-03-21,legacy,combined,wti,comm,247109,294301,,-47192,,,,67,83,391567
 1995-03-21,legacy,combined,wti,nonrept,74870,64311,,10559,,,,,,391567
@@ -20927,6 +20942,9 @@ date,scheme,basis,contract,category,long,short,spread,net,net_chg,pctile,z,trade
 2026-11-24,legacy,combined,wti,noncomm,302316,160703,917381,141613,-13000,47.0,-1.24,141,68,2317527
 2026-11-24,legacy,combined,wti,comm,1018773,1187566,,-168793,9320,51.7,1.14,92,95,2317527
 2026-11-24,legacy,combined,wti,nonrept,79056,51877,,27179,3680,77.3,-0.02,,,2317527
+2026-12-01,legacy,combined,wti,noncomm,290167,159051,915366,131116,-10497,45.7,-1.42,136,74,2334920
+2026-12-01,legacy,combined,wti,comm,1051691,1199831,,-148140,20653,53.1,1.46,94,93,2334920
+2026-12-01,legacy,combined,wti,nonrept,77696,60672,,17024,-10155,64.2,-0.83,,,2334920
 1986-01-15,legacy,futonly,wti,noncomm,2560,11594,5317,-9034,,,,20,53,74334
 1986-01-15,legacy,futonly,wti,comm,53426,42097,,11329,,,,74,70,74334
 1986-01-15,legacy,futonly,wti,nonrept,13031,15326,,-2295,,,,,,74334
@@ -26756,6 +26774,9 @@ date,scheme,basis,contract,category,long,short,spread,net,net_chg,pctile,z,trade
 2026-11-24,legacy,futonly,wti,noncomm,294850,242415,549795,52435,-10701,48.8,-1.72,104,68,1823549
 2026-11-24,legacy,futonly,wti,comm,909664,985912,,-76248,7274,46.9,1.64,86,92,1823549
 2026-11-24,legacy,futonly,wti,nonrept,69240,45427,,23813,3427,80.2,-0.03,,,1823549
+2026-12-01,legacy,futonly,wti,noncomm,287747,246157,553539,41590,-10845,45.8,-1.85,104,70,1850112
+2026-12-01,legacy,futonly,wti,comm,941151,997066,,-55915,20333,51.3,1.89,87,89,1850112
+2026-12-01,legacy,futonly,wti,nonrept,67675,53350,,14325,-9488,67.0,-0.85,,,1850112
 1995-03-21,legacy,options,wti,noncomm,3531,1928,12602,1603,,,,,,58202
 1995-03-21,legacy,options,wti,comm,42949,44251,,-1302,,,,,,58202
 1995-03-21,legacy,options,wti,nonrept,-880,-579,,-301,,,,,,58202
@@ -31664,3 +31685,6 @@ date,scheme,basis,contract,category,long,short,spread,net,net_chg,pctile,z,trade
 2026-11-24,legacy,options,wti,noncomm,7466,-81712,367586,89178,-2299,97.4,1.69,,,493978
 2026-11-24,legacy,options,wti,comm,109109,201654,,-92545,2046,2.1,-1.65,,,493978
 2026-11-24,legacy,options,wti,nonrept,9816,6450,,3366,253,71.9,0.05,,,493978
+2026-12-01,legacy,options,wti,noncomm,2420,-87106,361827,89526,348,97.6,1.67,,,484808
+2026-12-01,legacy,options,wti,comm,110540,202765,,-92225,320,2.2,-1.62,,,484808
+2026-12-01,legacy,options,wti,nonrept,10021,7322,,2699,-667,65.7,-0.29,,,484808
